@@ -3,8 +3,9 @@ title: "【React+Recharts】データ可視化のために1プロジェクトだ
 emoji: "📊"
 type: "tech"
 topics: ["react", "recharts", "fastapi", "python", "個人開発"]
-published: false
+published: true
 ---
+![](https://static.zenn.studio/user-upload/c939d9a24464-20261108.png)
 
 ## この記事でわかること
 
