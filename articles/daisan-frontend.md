@@ -3,8 +3,10 @@ title: "バリデーションエラーの表示形式がバラバラだった話
 emoji: "🎳"
 type: "tech"
 topics: ["react", "fastapi", "python", "個人開発", "ポートフォリオ"]
-published: false
+published: true
 ---
+
+![](/images/daisandan-frontend.jpg)
 
 ## この記事でわかること
 
